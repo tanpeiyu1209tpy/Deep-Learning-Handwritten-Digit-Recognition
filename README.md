@@ -1,6 +1,6 @@
 # Deep-Learning-Handwritten-Digit-Recognition
 
-**Year 1 Semester 1 Project**  
+**Year 2 Semester 3 Project**  
 Authors: **Kwah Wen Yao, Leong Yao Cheng, Tan Pei Yu, Tay Re Zen, Chrisitan Daniel, Berwyn Delroy**
 
 ## Project Description
